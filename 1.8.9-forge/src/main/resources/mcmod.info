@@ -1,0 +1,17 @@
+[
+{
+  "modid": "chatfilter189",
+  "name": "Chat Filter 1.8.9",
+  "description": "Hides spam, exact matches, and replaces toxic words. v3.0",
+  "version": "3.0.0",
+  "mcversion": "1.8.9",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Zimberkik"],
+  "credits": "",
+  "logoFile": "chatfilter.png",
+  "screenshots": [],
+  "parent": "",
+  "guiFactory": "com.zimberkik.chatfilter189.ChatFilterGuiFactory"
+}
+]

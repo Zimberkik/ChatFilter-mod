@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "chatfilter",
+  "version": "${version}",
+  "name": "Chat Filter",
+  "description": "v3.0 - Absolute Control over your chat. Regex Spam, Exact Match & Toxic Replacer.",
+  "icon": "chatfilter.png",
+  "authors": ["Zimberkik"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.zimberkik.chatfilter.ChatFilterMod"],
+    "modmenu": ["com.zimberkik.chatfilter.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "modmenu": "*"
+  }
+}
